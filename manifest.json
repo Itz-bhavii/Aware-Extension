@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Aware — Intentional Browsing",
+  "version": "1.0.0",
+  "description": "A privacy-first mindful interruption extension for intentional Incognito browsing.",
+  "minimum_chrome_version": "114",
+  "incognito": "split",
+  "permissions": ["storage", "tabs"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Aware",
+    "default_icon": {
+      "16": "assets/icons/icon-16.png",
+      "48": "assets/icons/icon-48.png",
+      "128": "assets/icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  },
+  "options_page": "pages/options.html",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/*",
+        "pages/*.css",
+        "pages/*.js",
+        "pages/interruption.html"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
